@@ -23833,14 +23833,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:7.0.6, cross-spawn@npm:^7.0.0, cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+"cross-spawn@npm:7.1.1":
+  version: 7.1.1
+  resolution: "cross-spawn@npm:7.1.1"
   dependencies:
     path-key: ^3.1.0
     shebang-command: ^2.0.0
     which: ^2.0.1
-  checksum: 8d306efacaf6f3f60e0224c287664093fa9185680b2d195852ba9a863f85d02dcc737094c6e512175f8ee0161f9b87c73c6826034c2422e39de7d6569cf4503b
+  checksum: 9e1063ef8f94b75d95edadcbda739f9a104ad951c2931abdcdcbeef12b5699808295918aa11aeb7a0c452e4aff9a7e9046c9fdb1bf4d0022376b2927311e8a60
   languageName: node
   linkType: hard
 
@@ -23864,6 +23864,17 @@ __metadata:
     shebang-command: ^1.2.0
     which: ^1.2.9
   checksum: a6e2e5b04a0e0f806c1df45f92cd079b65f95fbe5a7650ee1ab60318c33a6c156a8a2f8b6898f57764f7363ec599a0625e9855dfa78d52d2d73dbd32eb11c25e
+  languageName: node
+  linkType: hard
+
+"cross-spawn@npm:^7.0.0, cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3":
+  version: 7.0.6
+  resolution: "cross-spawn@npm:7.0.6"
+  dependencies:
+    path-key: ^3.1.0
+    shebang-command: ^2.0.0
+    which: ^2.0.1
+  checksum: 8d306efacaf6f3f60e0224c287664093fa9185680b2d195852ba9a863f85d02dcc737094c6e512175f8ee0161f9b87c73c6826034c2422e39de7d6569cf4503b
   languageName: node
   linkType: hard
 
@@ -33906,7 +33917,7 @@ __metadata:
     content-hash: 2.5.2
     contentful: ^11.5.22
     cron-parser: ^4.9.0
-    cross-spawn: 7.0.6
+    cross-spawn: 7.1.1
     crypto-js: ^4.2.0
     d3-shape: ^3.2.0
     dayjs: ^1.11.13
